@@ -6,6 +6,7 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+	"github.com/common-nighthawk/go-figure"
 )
 
 var (
@@ -17,6 +18,9 @@ var (
 func inputPath() {
 	reader := bufio.NewReader(os.Stdin)
 
+	// figure.NewFigure("Directory Scanner", "doom" , true).Print()
+	figure.NewFigure("Directory Scanner", "mini", true).Print()
+	
 	fmt.Println("Enter Your Directory Path:")
 	input, _ := reader.ReadString('\n')
 	root = strings.TrimSpace(input)
