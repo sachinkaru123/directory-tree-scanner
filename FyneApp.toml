@@ -1,0 +1,6 @@
+[Details]
+    Icon = "icons/icon.png"
+    Name = "Directory Tree Scanner"
+    ID = "com.sachin.directorytreescanner"
+    Version = "1.0.0"
+    Build = 1

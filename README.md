@@ -1,50 +1,52 @@
-# 🌳 Directory Tree Scanner
+# Directory Tree Scanner
 
-A lightweight and interactive **Go CLI tool** that scans directories recursively and displays a beautifully formatted **tree structure** of all folders and files — with optional file sizes and export to text.
+A simple directory scanner built with Golang. It can be run as a CLI tool or a GUI application.
 
----
+## Prerequisites
 
-## 🧭 Overview
+To build and run this application on Linux, you need GCC and the requested development headers for Fyne/OpenGL.
 
-`Directory Tree Scanner` helps you visualize your entire filesystem structure directly from the terminal.  
-It can show **file sizes**, **include hidden files**, and even **save the output as a text document** for documentation or sharing.
+Run the following command to install them:
 
-Perfect for developers who want to quickly inspect project layouts, generate structure maps, or clean up folder hierarchies.
+```bash
+sudo apt-get install gcc libgl1-mesa-dev xorg-dev
+```
 
----
+## Installation
 
-## 🚀 Features
+```bash
+# Clone the repo
+git clone <repo-url>
+cd directory-tree-scanner
 
-- 🗂️ **Recursive Scanning** – Automatically explores all folders and subfolders.  
-- 📏 **Optional File Sizes** – Displays human-readable file sizes (B, KB, MB, GB).  
-- 👀 **Supports Hidden Files** – Optionally include or exclude hidden files/folders.  
-- 🧹 **.git Folder Cleaner (optional)** – Can remove `.git` directories if desired.  
-- 💾 **Export Results** – Save the tree map as a `.txt` file.  
-- ⚙️ **Cross-Platform** – Works on Linux, macOS, and Windows.  
-- 🧠 **Simple, Fast, and Written in Go!**
+# Install dependencies
+go mod tidy
+```
 
----
+## Usage
 
-## 🧰 Tech Stack
+### Run GUI (Default)
+```bash
+make run
+# OR
+go run .
+```
 
-| Component | Description |
-|------------|-------------|
-| **Language** | Go (Golang) |
-| **Packages** | `os`, `filepath`, `bufio`, `strings`, `fmt` |
+### Run CLI
+```bash
+make cli
+# OR
+go run . -cli
+```
 
----
+### Build Executable
+```bash
+make build
+./scanner
+```
 
-## 📦 Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/sachinkaru123/directory-tree-scanner.git
-   cd directory-tree-scanner
-
-   * you can run directly with go run main.go
-
-2. make build or you can directly
-   * you must have go installed to your system:  go version go1.22.2
-   * also you can install make package if using make
-
-   make run
+### Package Application (Linux)
+Creates a standalone executable with icon.
+```bash
+make package
+```

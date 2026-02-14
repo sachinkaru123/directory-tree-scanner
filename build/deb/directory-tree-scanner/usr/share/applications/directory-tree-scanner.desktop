@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Directory Tree Scanner
+Comment=A directory tree scanner application with GUI and CLI modes.
+Exec=/usr/local/bin/directory-tree-scanner
+Icon=directory-tree-scanner
+Terminal=false
+Categories=Utility;

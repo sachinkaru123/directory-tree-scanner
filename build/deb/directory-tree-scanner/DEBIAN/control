@@ -1,0 +1,8 @@
+Package: directory-tree-scanner
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Sachin <sachin@example.com>
+Description: A directory tree scanner application with GUI and CLI modes.
+Installed-Size: 31748
